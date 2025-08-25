@@ -50,13 +50,3 @@
   ---
 </div>
 
-<div align="center">
-
-  ----
-  |  Language Overview | In detail |
-  |--------------------|-----------|
-  | ![Langs in summary](https://github-readme-stats.vercel.app/api/top-langs/?username=edwinrivera1995&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact&langs_count=4) | ![Contributions](https://streak-stats.demolab.com?user=edwinrivera1995&theme=tokyonight)  |
-  ---
-</div>
-
-<img src="https://github-profile-trophy.vercel.app/?username=edwinrivera1995" alt="edwinrivera1995" />
